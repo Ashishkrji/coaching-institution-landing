@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCoach | Quality Education for NEET, JEE & School Programs</title>
+    <meta name="description" content="EduCoach provides quality education for competitive exams like NEET, JEE, and school programs. Over a decade of experience with personalized teaching and expert faculty.">
+    <meta name="keywords" content="EduCoach, NEET coaching, JEE coaching, school programs, competitive exams, personalized teaching, expert faculty">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-mortarboard me-2"></i>EduCoach
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#instructors">Instructors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-6 text-white" data-aos="fade-right">
+                    <h1 class="display-3 fw-bold mb-4">Quality Education for a Successful Future</h1>
+                    <p class="lead mb-4">Expert coaching for NEET, JEE, and foundational school programs with over a decade of experience. Personalized teaching methods and result-oriented approach to help you achieve academic excellence.</p>
+                    <div class="d-flex flex-column flex-lg-row gap-3">
+                        <button class="btn btn-light btn-lg px-4 py-2" onclick="scrollToSection('contact')">Enroll Now</button>
+                        <button class="btn btn-outline-light btn-lg px-4 py-2" onclick="scrollToSection('courses')">Explore Programs</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block" data-aos="fade-left">
+                    <div class="hero-image-container">
+                        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Coaching Session" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="About EduCoach" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <h2 class="display-5 fw-bold mb-4">About EduCoach</h2>
+                    <p class="lead">At EduCoach, we believe that quality education is the foundation for a successful future.</p>
+                    <p>With over a decade of experience in coaching students for competitive exams like NEET, JEE, and foundational school programs, we are committed to delivering excellence through personalized teaching, expert faculty, and result-oriented methods. Our mission is to empower students with not just academic knowledge but also critical thinking, problem-solving skills, and the confidence to face real-world challenges.</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+                                <span>10+ Years Experience</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+                                <span>Expert Faculty</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+                                <span>Personalized Teaching</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+                                <span>Result-Oriented Methods</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Our Coaching Programs</h2>
+                <p class="lead">Comprehensive programs designed for academic excellence in competitive exams</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="feature-icon bg-primary bg-gradient rounded mb-4 d-inline-flex align-items-center justify-content-center">
+                                <i class="bi bi-file-earmark-medical fs-2 text-white"></i>
+                            </div>
+                            <h4 class="card-title">NEET Coaching</h4>
+                            <p class="card-text">Specialized coaching for medical entrance exams with expert faculty, comprehensive study material, and regular assessments to track progress.</p>
+                            <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="feature-icon bg-success bg-gradient rounded mb-4 d-inline-flex align-items-center justify-content-center">
+                                <i class="bi bi-calculator fs-2 text-white"></i>
+                            </div>
+                            <h4 class="card-title">JEE Coaching</h4>
+                            <p class="card-text">Comprehensive preparation for engineering entrance exams with focus on conceptual clarity, problem-solving techniques, and mock tests.</p>
+                            <a href="#" class="btn btn-outline-success">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="feature-icon bg-warning bg-gradient rounded mb-4 d-inline-flex align-items-center justify-content-center">
+                                <i class="bi bi-book fs-2 text-white"></i>
+                            </div>
+                            <h4 class="card-title">School Foundation</h4>
+                            <p class="card-text">Strong foundation programs for students from classes 6-10 to build conceptual understanding and excel in school curriculum.</p>
+                            <a href="#" class="btn btn-outline-warning">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="feature-icon bg-info bg-gradient rounded mb-4 d-inline-flex align-items-center justify-content-center">
+                                <i class="bi bi-graph-up fs-2 text-white"></i>
+                            </div>
+                            <h4 class="card-title">Dropper Program</h4>
+                            <p class="card-text">Specialized coaching for students repeating NEET/JEE exams with focused revision strategies and advanced problem-solving techniques.</p>
+                            <a href="#" class="btn btn-outline-info">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="feature-icon bg-danger bg-gradient rounded mb-4 d-inline-flex align-items-center justify-content-center">
+                                <i class="bi bi-clipboard-check fs-2 text-white"></i>
+                            </div>
+                            <h4 class="card-title">Test Series</h4>
+                            <p class="card-text">Comprehensive test series for NEET and JEE with detailed performance analysis and rank prediction.</p>
+                            <a href="#" class="btn btn-outline-danger">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="feature-icon bg-secondary bg-gradient rounded mb-4 d-inline-flex align-items-center justify-content-center">
+                                <i class="bi bi-person-workspace fs-2 text-white"></i>
+                            </div>
+                            <h4 class="card-title">Doubt Solving</h4>
+                            <p class="card-text">Regular doubt solving sessions with expert faculty to clarify concepts and strengthen problem-solving abilities.</p>
+                            <a href="#" class="btn btn-outline-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructors Section -->
+    <section id="instructors" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Meet Our Expert Faculty</h2>
+                <p class="lead">Learn from the best in the industry with over a decade of experience</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" class="card-img-top rounded-circle mx-auto mt-4" alt="Instructor" style="width: 150px; height: 150px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Dr. Rajesh Kumar</h5>
+                            <p class="text-muted">Physics Expert</p>
+                            <p class="card-text">M.Tech in Physics with 15 years of experience in JEE coaching. Former HOD at premier coaching institutes.</p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="text-decoration-none"><i class="bi bi-twitter"></i></a>
+                                <a href="#" class="text-decoration-none"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="card-img-top rounded-circle mx-auto mt-4" alt="Instructor" style="width: 150px; height: 150px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Dr. Priya Sharma</h5>
+                            <p class="text-muted">Chemistry Expert</p>
+                            <p class="card-text">PhD in Chemistry with 12 years of experience in NEET coaching. Published researcher with numerous papers.</p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="text-decoration-none"><i class="bi bi-twitter"></i></a>
+                                <a href="#" class="text-decoration-none"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <img src="https://randomuser.me/api/portraits/men/22.jpg" class="card-img-top rounded-circle mx-auto mt-4" alt="Instructor" style="width: 150px; height: 150px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Prof. Anil Verma</h5>
+                            <p class="text-muted">Mathematics Expert</p>
+                            <p class="card-text">M.Sc. Mathematics with 14 years of experience in JEE coaching. Known for unique problem-solving approaches.</p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="text-decoration-none"><i class="bi bi-twitter"></i></a>
+                                <a href="#" class="text-decoration-none"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" class="card-img-top rounded-circle mx-auto mt-4" alt="Instructor" style="width: 150px; height: 150px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Dr. Sunita Rao</h5>
+                            <p class="text-muted">Biology Expert</p>
+                            <p class="card-text">PhD in Biotechnology with 13 years of experience in NEET coaching. Former research scientist.</p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="text-decoration-none"><i class="bi bi-twitter"></i></a>
+                                <a href="#" class="text-decoration-none"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Student Success Stories</h2>
+                <p class="lead">Hear from our students who achieved their dreams with EduCoach</p>
+            </div>
+            
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+                </div>
+                
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card border-0 shadow-sm">
+                                    <div class="card-body p-5 text-center">
+                                        <div class="mb-4">
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                        </div>
+                                        <p class="card-text fs-5 mb-4">"EduCoach transformed my preparation for NEET. The personalized attention and structured approach helped me secure an All India Rank of 487. The faculty's deep understanding of the exam pattern and their continuous support made all the difference."</p>
+                                        <div class="d-flex align-items-center justify-content-center">
+                                            <img src="https://randomuser.me/api/portraits/women/32.jpg" class="rounded-circle me-3" width="60" height="60" alt="Student">
+                                            <div class="text-start">
+                                                <h6 class="mb-0">Aditi Sharma</h6>
+                                                <small class="text-muted">NEET 2024, AIR 487</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card border-0 shadow-sm">
+                                    <div class="card-body p-5 text-center">
+                                        <div class="mb-4">
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                        </div>
+                                        <p class="card-text fs-5 mb-4">"Joining EduCoach for JEE coaching was the best decision I made. The conceptual clarity provided by the faculty and the regular mock tests helped me secure a rank of 1,245 in JEE Advanced. Their doubt-solving sessions were particularly helpful."</p>
+                                        <div class="d-flex align-items-center justify-content-center">
+                                            <img src="https://randomuser.me/api/portraits/men/41.jpg" class="rounded-circle me-3" width="60" height="60" alt="Student">
+                                            <div class="text-start">
+                                                <h6 class="mb-0">Rohan Patel</h6>
+                                                <small class="text-muted">JEE Advanced 2024, Rank 1,245</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card border-0 shadow-sm">
+                                    <div class="card-body p-5 text-center">
+                                        <div class="mb-4">
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                            <i class="bi bi-star-fill text-warning fs-3"></i>
+                                        </div>
+                                        <p class="card-text fs-5 mb-4">"As a dropper, I was skeptical about my chances of success. EduCoach's dropper program gave me a structured approach and renewed confidence. With their expert guidance, I secured a medical seat in one of the top government colleges. Their faculty truly cares about each student's success."</p>
+                                        <div class="d-flex align-items-center justify-content-center">
+                                            <img src="https://randomuser.me/api/portraits/women/65.jpg" class="rounded-circle me-3" width="60" height="60" alt="Student">
+                                            <div class="text-start">
+                                                <h6 class="mb-0">Kavita Reddy</h6>
+                                                <small class="text-muted">NEET 2023, AIR 892</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right">
+                    <h2 class="display-5 fw-bold mb-4">Get In Touch</h2>
+                    <p class="lead mb-4">Join our growing community of achievers and take the first step toward academic success today.</p>
+                    
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="bi bi-geo-alt fs-4 text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Location</h5>
+                                    <p>EduCoach Learning Center<br>123 Education Street, Knowledge City<br>Academic District, AC 560001</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="bi bi-telephone fs-4 text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Phone</h5>
+                                    <p>+91 98765 43210</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="bi bi-envelope fs-4 text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Email</h5>
+                                    <p>info@educoach.in</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="bi bi-clock fs-4 text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Hours</h5>
+                                    <p>Monday-Saturday: 8am-8pm<br>Sunday: 9am-2pm (Doubt Solving Sessions)<br>Admissions Open: All Days</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <form id="contactForm">
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="interest" class="form-label">Program of Interest</label>
+                                    <select class="form-select" id="interest" required>
+                                        <option value="">Select a program</option>
+                                        <option value="neet">NEET Coaching</option>
+                                        <option value="jee">JEE Coaching</option>
+                                        <option value="foundation">School Foundation</option>
+                                        <option value="dropper">Dropper Program</option>
+                                        <option value="test-series">Test Series</option>
+                                        <option value="doubt">Doubt Solving Sessions</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-mortarboard me-2"></i>EduCoach
+                    </h5>
+                    <p>Quality education for a successful future. Over a decade of excellence in coaching students for NEET, JEE, and foundational school programs.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-linkedin fs-4"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-decoration-none text-white">Home</a></li>
+                        <li class="mb-2"><a href="#about" class="text-decoration-none text-white">About</a></li>
+                        <li class="mb-2"><a href="#courses" class="text-decoration-none text-white">Programs</a></li>
+                        <li class="mb-2"><a href="#instructors" class="text-decoration-none text-white">Faculty</a></li>
+                        <li class="mb-2"><a href="#testimonials" class="text-decoration-none text-white">Success Stories</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-decoration-none text-white">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-3">Programs</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">NEET Coaching</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">JEE Coaching</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">School Foundation</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Dropper Program</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Test Series</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Doubt Solving</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Newsletter</h5>
+                    <p>Subscribe to our newsletter for exam tips, insights, and special offers.</p>
+                    <form id="newsletterForm">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                            <button class="btn btn-primary" type="submit">Join</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 EduCoach. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item"><a href="#" class="text-decoration-none text-white">Privacy Policy</a></li>
+                        <li class="list-inline-item"><a href="#" class="text-decoration-none text-white">Terms of Service</a></li>
+                        <li class="list-inline-item"><a href="#" class="text-decoration-none text-white">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

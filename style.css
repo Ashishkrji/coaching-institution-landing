@@ -1,0 +1,346 @@
+/* Custom CSS for EduCoach Landing Page */
+
+:root {
+  --primary-color: #2c5aa0;
+  --secondary-color: #1a3665;
+  --accent-color: #4a7bc9;
+  --light-color: #f8f9fa;
+  --dark-color: #212529;
+  --font-primary: 'Poppins', sans-serif;
+  --font-secondary: 'Open Sans', sans-serif;
+}
+
+/* General Styles */
+body {
+  font-family: var(--font-secondary);
+  color: var(--dark-color);
+  overflow-x: hidden;
+  padding-top: 70px; /* Account for fixed navbar */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  font-weight: 700;
+}
+
+/* Navigation */
+.navbar {
+  background-color: rgba(44, 90, 160, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.navbar-brand i {
+  color: var(--accent-color);
+}
+
+.nav-link {
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent-color) !important;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(rgba(44, 90, 160, 0.85), rgba(26, 54, 101, 0.85)), 
+              url('https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(44, 90, 160, 0.9), rgba(26, 54, 101, 0.6));
+  z-index: -1;
+}
+
+.hero-image-container {
+  position: relative;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Buttons */
+.btn {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  border-radius: 50px;
+  padding: 12px 24px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(44, 90, 160, 0.3);
+}
+
+.btn-light {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.btn-light:hover {
+  background-color: #e9ecef;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.btn-outline-light:hover {
+  color: var(--dark-color) !important;
+}
+
+/* Sections */
+section {
+  padding: 80px 0;
+}
+
+.bg-light {
+  background-color: #f8f9fa !important;
+}
+
+/* Feature Icons */
+.feature-icon {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Cards */
+.card {
+  transition: all 0.3s ease;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(44, 90, 160, 0.15) !important;
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-header {
+  border-radius: 15px 15px 0 0 !important;
+}
+
+/* Testimonials */
+.card .bi-star-fill {
+  font-size: 1.2rem;
+}
+
+/* Contact Section */
+#contact .form-control,
+#contact .form-select {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+#contact .form-control:focus,
+#contact .form-select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.25rem rgba(44, 90, 160, 0.25);
+}
+
+/* Footer */
+footer {
+  background-color: var(--secondary-color) !important;
+}
+
+footer a {
+  transition: all 0.3s ease;
+}
+
+footer a:hover {
+  color: var(--accent-color) !important;
+}
+
+footer .input-group {
+  max-width: 300px;
+}
+
+footer .form-control {
+  border-radius: 50px 0 0 50px !important;
+  border: none;
+}
+
+footer .btn {
+  border-radius: 0 50px 50px 0 !important;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fadeInUp {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Carousel */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 50px;
+  height: 50px;
+  background-color: rgba(44, 90, 160, 0.5);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  background-color: rgba(44, 90, 160, 0.8);
+  opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: none;
+  margin: 0 5px;
+}
+
+.carousel-indicators .active {
+  background-color: var(--primary-color);
+}
+
+/* Responsive Design */
+@media (max-width: 991.98px) {
+  .hero-section {
+    height: auto;
+    min-height: 100vh;
+    padding: 150px 0 80px;
+  }
+  
+  .navbar-nav {
+    padding: 20px 0;
+  }
+  
+  .navbar-nav .btn {
+    width: 100%;
+  }
+  
+  section {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    text-align: center;
+  }
+  
+  .hero-section .display-3 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-section .lead {
+    font-size: 1rem;
+  }
+  
+  .hero-image-container {
+    margin-top: 40px;
+  }
+  
+  .d-flex.flex-column.flex-lg-row {
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+  
+  footer .text-md-start {
+    text-align: center !important;
+  }
+  
+  footer .text-md-end {
+    text-align: center !important;
+  }
+  
+  footer .list-inline {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  footer .list-inline-item {
+    margin: 5px;
+  }
+}
+
+/* Utility Classes */
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-gradient {
+  background: linear-gradient(45deg, var(--primary-color), var(--accent-color)) !important;
+}
+
+.shadow-sm {
+  box-shadow: 0 0.125rem 0.25rem rgba(44, 90, 160, 0.075) !important;
+}
+
+.shadow {
+  box-shadow: 0 0.5rem 1rem rgba(44, 90, 160, 0.15) !important;
+}
